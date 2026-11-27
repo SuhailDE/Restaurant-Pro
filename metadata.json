@@ -1,0 +1,6 @@
+{
+  "name": "RestaurantPro",
+  "description": "Full-stack restaurant ordering, table reservation, kitchen display, and operations management platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
